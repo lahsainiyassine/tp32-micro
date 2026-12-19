@@ -6,3 +6,9 @@
 - `deploy/docker-compose.yml` : orchestration des microservices
 - `Jenkinsfile` : Clone → Build & Analyse SonarQube en parallèle (`SonarQube-Car`, `SonarQube-Client`) → `docker-compose up -d --build`
 - Ngrok (`ngrok http http://localhost:8080`) + Webhook GitHub (`https://<URL_NGROK>/github-webhook/`)
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd test (server_eureka, client, car, gateway)`
+
+![Capture d'exécution - tp32-micro](screenshots/execution.png)
