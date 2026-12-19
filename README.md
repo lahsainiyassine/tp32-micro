@@ -7,8 +7,14 @@
 - `Jenkinsfile` : Clone → Build & Analyse SonarQube en parallèle (`SonarQube-Car`, `SonarQube-Client`) → `docker-compose up -d --build`
 - Ngrok (`ngrok http http://localhost:8080`) + Webhook GitHub (`https://<URL_NGROK>/github-webhook/`)
 
-## Capture d'écran d'exécution
 
-Commande exécutée : `.\mvnw.cmd test (server_eureka, client, car, gateway)`
+## Captures d'écran d'exécution
 
-![Capture d'exécution - tp32-micro](screenshots/execution.png)
+### 1. Tableau de bord Spring Cloud Eureka (`http://localhost:8761`)
+![Tableau de bord Spring Cloud Eureka (`http://localhost:8761`)](screenshots/01-eureka-dashboard.png)
+
+### 2. Pipeline CI/CD parallèle `Jenkinsfile` + SonarQube + Compose
+![Pipeline CI/CD parallèle `Jenkinsfile` + SonarQube + Compose](screenshots/02-pipeline-jenkins-sonarqube.png)
+
+### 3. Tests d'intégration de tous les microservices (`mvnw test`)
+![Tests d'intégration de tous les microservices (`mvnw test`)](screenshots/03-tests-maven.png)
